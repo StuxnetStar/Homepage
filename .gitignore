@@ -1,0 +1,9 @@
+# Generated output
+_bmad-output/
+
+# OS files
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
