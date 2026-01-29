@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Contrast Test</title>
+  <style>
+    body {
+      background: #1a1a2e;
+      padding: 40px;
+      font-family: monospace;
+      color: white;
+    }
+    .swatch {
+      display: inline-block;
+      width: 100px;
+      height: 100px;
+      margin: 10px;
+      border: 2px solid white;
+    }
+    .label {
+      text-align: center;
+      margin-top: 5px;
+      font-size: 12px;
+    }
+    .container {
+      background: #1a1a2e;
+      padding: 20px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <h1>Belief Engines - Color Contrast Test</h1>
+  <p>Background: #1a1a2e (RGB: 26, 26, 46)</p>
+
+  <div class="container">
+    <h2>Orb Colors (Should be clearly visible)</h2>
+
+    <div>
+      <div class="swatch" style="background: #ff8c00;"></div>
+      <div class="label">Orb Core<br>#ff8c00</div>
+    </div>
+
+    <div>
+      <div class="swatch" style="background: #ffaa00;"></div>
+      <div class="label">Orb Glow<br>#ffaa00</div>
+    </div>
+
+    <div>
+      <div class="swatch" style="background: #66ccff;"></div>
+      <div class="label">Crack Blue<br>#66ccff</div>
+    </div>
+
+    <div>
+      <div class="swatch" style="background: #ffffff;"></div>
+      <div class="label">Crack Glow<br>#ffffff</div>
+    </div>
+  </div>
+
+  <div style="margin-top: 40px;">
+    <h2>OLD vs NEW Comparison</h2>
+    <div class="container">
+      <div>
+        <div class="swatch" style="background: #ff6600;"></div>
+        <div class="label">OLD Orb Core<br>#ff6600</div>
+      </div>
+
+      <div>
+        <div class="swatch" style="background: #ff8c00;"></div>
+        <div class="label">NEW Orb Core<br>#ff8c00<br>(Brighter!)</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

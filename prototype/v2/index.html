@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>BITCOINOLOGY // v2 - Shatter + Currents</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Page container -->
+  <div class="page-container">
+    <header class="page-header">
+      <h1 class="page-title">BELIEF ENGINES</h1>
+      <p class="page-subtitle">CONTRIBUTOR NETWORK</p>
+    </header>
+
+    <!-- The visualization box (1:1 square) -->
+    <div id="viz-container" class="viz-container">
+      <canvas id="graph-canvas"></canvas>
+
+      <!-- ID Card Panel (overlay) -->
+      <div id="terminal-panel" class="terminal-panel hidden">
+        <div class="terminal-header">
+          <span class="terminal-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </span>
+          <span class="terminal-title" id="terminal-title">ENTITY.exe</span>
+          <button class="terminal-close" id="terminal-close">X</button>
+        </div>
+        <div class="terminal-content" id="terminal-content"></div>
+      </div>
+    </div>
+
+    <!-- Search bar - below the viz -->
+    <div class="search-container">
+      <textarea class="search-input" rows="1" placeholder="ASK A BIG QUESTION..."></textarea>
+      <button class="search-btn">SEARCH</button>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-bar">
+      <span id="node-count">0</span> CONTRIBUTORS INDEXED
+    </div>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+    }
+  }
+  </script>
+  <script src="data.js"></script>
+  <script type="module" src="graph.js"></script>
+</body>
+</html>
