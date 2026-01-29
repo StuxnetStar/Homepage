@@ -692,13 +692,14 @@ function updateSparks() {
 // IDLE TIMEOUT
 // ─────────────────────────────────────────────────────────────
 
-function checkIdleTimeout() {
-  if (state === 'expanded') {
-    if (Date.now() - lastInteractionTime > CONFIG.idleTimeout) {
-      startCollapse();
-    }
-  }
-}
+// Idle timeout disabled - graph only resets on page refresh
+// function checkIdleTimeout() {
+//   if (state === 'expanded') {
+//     if (Date.now() - lastInteractionTime > CONFIG.idleTimeout) {
+//       startCollapse();
+//     }
+//   }
+// }
 
 // ─────────────────────────────────────────────────────────────
 // TERMINAL PANEL
@@ -889,7 +890,7 @@ function animate() {
       break;
     case 'expanded':
       updateBrownianMotion();
-      checkIdleTimeout();
+      // checkIdleTimeout(); // Disabled - only reset on page refresh
       break;
     case 'dissolving':
       updateDissolve();
